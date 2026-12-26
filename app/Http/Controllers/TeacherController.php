@@ -15,7 +15,7 @@ class TeacherController extends Controller
         return view('teachers.index', compact('teachers'));
     }
 
-    // CREATE: Show create form
+
     public function create()
     {
         return view('teachers.create');
