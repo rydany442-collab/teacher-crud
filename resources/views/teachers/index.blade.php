@@ -1,6 +1,6 @@
 @extends('layouts.layout1')
 
-@section('title', 'Teachers')
+@section('title', 'Teachers List')
 
 @section('content')
     @if (session('success'))
